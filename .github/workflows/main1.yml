@@ -30,13 +30,10 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
-
       - name: Install Android SDK packages
         run: |
-          sdkmanager --install "platform-tools" "platforms;android-36" "build-tools;36.0.0"
-          yes | sdkmanager --licenses
+          echo "y" | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --install "platform-tools" "platforms;android-36" "build-tools;36.0.0"
+          yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --licenses
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
@@ -44,10 +41,6 @@ jobs:
       - name: Make Gradle wrapper executable
         run: chmod +x ./gradlew
 
-      # The project contains .env.example and ignores the real .env file.
-      # Copying the example lets the Secrets Gradle Plugin resolve its defaults
-      # without committing private credentials. Real values can be supplied as
-      # GitHub Actions secrets if the app requires them at build time.
       - name: Prepare environment properties
         run: |
           if [ -f .env.example ] && [ ! -f .env ]; then
@@ -67,12 +60,3 @@ jobs:
           path: app/build/outputs/apk/debug/*.apk
           if-no-files-found: error
           retention-days: 14
-
-      - name: Upload test reports
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: vish-arena-test-reports
-          path: app/build/reports/tests/
-          if-no-files-found: ignore
-          retention-days: 7
