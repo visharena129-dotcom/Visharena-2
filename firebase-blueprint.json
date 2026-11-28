@@ -1,0 +1,573 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Public gaming identity of a VISH ARENA user (no PII)",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "username": { "type": "string" },
+        "displayName": { "type": "string" },
+        "bio": { "type": "string" },
+        "avatarAssetId": { "type": "string" },
+        "photoUrl": { "type": "string" },
+        "gamingInterests": { "type": "array" },
+        "visibility": { "type": "string", "enum": ["PUBLIC", "PRIVATE"] },
+        "followersCount": { "type": "integer" },
+        "followingCount": { "type": "integer" },
+        "totalBroadcasts": { "type": "integer" },
+        "tournamentsPlayed": { "type": "integer" },
+        "tournamentsWon": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp via FieldValue.serverTimestamp()" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp via FieldValue.serverTimestamp()" }
+      },
+      "required": ["userId", "username", "displayName", "visibility", "followersCount", "followingCount", "totalBroadcasts", "tournamentsPlayed", "tournamentsWon", "createdAt", "updatedAt"]
+    },
+    "PrivateAccount": {
+      "title": "PrivateAccount",
+      "description": "Private PII and preferences isolated per user",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "email": { "type": "string" },
+        "fcmToken": { "type": "string" },
+        "notifyTournaments": { "type": "boolean" },
+        "notifyLive": { "type": "boolean" },
+        "notifyTeams": { "type": "boolean" },
+        "notifyFollows": { "type": "boolean" },
+        "blockedUids": { "type": "array" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "notifyTournaments", "notifyLive", "notifyTeams", "notifyFollows", "createdAt", "updatedAt"]
+    },
+    "ArenaNotification": {
+      "title": "ArenaNotification",
+      "description": "Platform notification record for a user",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "senderUid": { "type": "string" },
+        "type": { "type": "string", "enum": ["FOLLOW", "TOURNAMENT", "LIVE", "TEAM", "SYSTEM", "ADMIN"] },
+        "title": { "type": "string" },
+        "message": { "type": "string" },
+        "readStatus": { "type": "boolean" },
+        "refId": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "senderUid", "type", "title", "message", "readStatus", "createdAt", "updatedAt"]
+    },
+    "AdminAnnouncement": {
+      "title": "AdminAnnouncement",
+      "description": "Global or targeted push announcement authored by Vish Arena admins",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "message": { "type": "string" },
+        "category": { "type": "string", "enum": ["GENERAL", "TOURNAMENT", "LIVE", "MAINTENANCE", "URGENT"] },
+        "priority": { "type": "string", "enum": ["NORMAL", "HIGH", "URGENT"] },
+        "active": { "type": "boolean" },
+        "targetUid": { "type": "string" },
+        "senderUid": { "type": "string" },
+        "senderName": { "type": "string" },
+        "refId": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "message", "category", "priority", "active", "senderUid", "senderName", "createdAt", "updatedAt"]
+    },
+    "Game": {
+      "title": "Game",
+      "description": "Registered mobile/esports game in the directory",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "category": { "type": "string" },
+        "description": { "type": "string" },
+        "supportedPlatform": { "type": "string" },
+        "coverKey": { "type": "string" },
+        "creatorUid": { "type": "string" },
+        "approvalStatus": { "type": "string", "enum": ["APPROVED", "PENDING"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["name", "category", "description", "supportedPlatform", "coverKey", "creatorUid", "approvalStatus", "createdAt", "updatedAt"]
+    },
+    "Tournament": {
+      "title": "Tournament",
+      "description": "Esports tournament record",
+      "type": "object",
+      "properties": {
+        "hostUid": { "type": "string" },
+        "hostUsername": { "type": "string" },
+        "title": { "type": "string" },
+        "gameId": { "type": "string" },
+        "gameName": { "type": "string" },
+        "description": { "type": "string" },
+        "coverKey": { "type": "string" },
+        "format": { "type": "string", "enum": ["LEAGUE", "GROUPS", "KNOCKOUT"] },
+        "registrationMethod": { "type": "string", "enum": ["INDIVIDUAL", "TEAM"] },
+        "approvalMode": { "type": "string", "enum": ["AUTOMATIC", "MANUAL"] },
+        "visibility": { "type": "string", "enum": ["PUBLIC", "PRIVATE"] },
+        "maxParticipants": { "type": "integer" },
+        "participantCount": { "type": "integer" },
+        "startDateMillis": { "type": "integer" },
+        "registrationDeadlineMillis": { "type": "integer" },
+        "rulesText": { "type": "string" },
+        "prizeDetails": { "type": "string" },
+        "status": { "type": "string", "enum": ["DRAFT", "PENDING_APPROVAL", "UPCOMING", "ONGOING", "PAUSED", "COMPLETED", "CANCELLED"] },
+        "likesCount": { "type": "integer" },
+        "authorizedUids": { "type": "array" },
+        "competitionType": { "type": "string", "enum": ["INDIVIDUAL", "TEAM", "BOTH"] },
+        "registrationOpenMillis": { "type": "integer" },
+        "endDateMillis": { "type": "integer" },
+        "minTeamSize": { "type": "integer" },
+        "maxTeamSize": { "type": "integer" },
+        "matchIntervalMinutes": { "type": "integer" },
+        "timezoneId": { "type": "string" },
+        "contactInfo": { "type": "string" },
+        "posterKey": { "type": "string" },
+        "chatEnabled": { "type": "boolean" },
+        "chatCompetitorsOnly": { "type": "boolean" },
+        "mutedUids": { "type": "array" },
+        "assignedManagerUids": { "type": "array" },
+        "waitlistEnabled": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["hostUid", "hostUsername", "title", "gameId", "gameName", "description", "coverKey", "format", "registrationMethod", "approvalMode", "visibility", "maxParticipants", "participantCount", "startDateMillis", "registrationDeadlineMillis", "rulesText", "prizeDetails", "status", "likesCount", "authorizedUids", "createdAt", "updatedAt"]
+    },
+    "TournamentRegistration": {
+      "title": "TournamentRegistration",
+      "description": "Individual or team entry for a tournament",
+      "type": "object",
+      "properties": {
+        "tournamentId": { "type": "string" },
+        "hostUid": { "type": "string" },
+        "applicantUid": { "type": "string" },
+        "applicantName": { "type": "string" },
+        "teamId": { "type": "string" },
+        "teamName": { "type": "string" },
+        "rosterNames": { "type": "array" },
+        "status": { "type": "string", "enum": ["PENDING", "APPROVED", "REJECTED", "WAITLISTED", "CANCELLED", "WITHDRAWN", "DISQUALIFIED"] },
+        "note": { "type": "string" },
+        "assignedNumber": { "type": "string" },
+        "groupName": { "type": "string" },
+        "eligibilityVerified": { "type": "boolean" },
+        "infoRequestNote": { "type": "string" },
+        "checkedIn": { "type": "boolean" },
+        "checkedInAtMillis": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["tournamentId", "hostUid", "applicantUid", "applicantName", "status", "createdAt", "updatedAt"]
+    },
+    "TournamentMatch": {
+      "title": "TournamentMatch",
+      "description": "Scheduled or completed match inside a tournament",
+      "type": "object",
+      "properties": {
+        "tournamentId": { "type": "string" },
+        "hostUid": { "type": "string" },
+        "visibility": { "type": "string", "enum": ["PUBLIC", "PRIVATE"] },
+        "authorizedUids": { "type": "array" },
+        "roundNumber": { "type": "integer" },
+        "groupName": { "type": "string" },
+        "participantAId": { "type": "string" },
+        "participantAName": { "type": "string" },
+        "participantBId": { "type": "string" },
+        "participantBName": { "type": "string" },
+        "scoreA": { "type": "integer" },
+        "scoreB": { "type": "integer" },
+        "winnerId": { "type": "string" },
+        "winnerName": { "type": "string" },
+        "status": { "type": "string", "enum": ["SCHEDULED", "READY", "LIVE", "AWAITING_RESULTS", "COMPLETED", "POSTPONED", "CANCELLED", "UNDER_DISPUTE"] },
+        "linkedBroadcastId": { "type": "string" },
+        "scheduledTimeMillis": { "type": "integer" },
+        "announcement": { "type": "string" },
+        "matchNumber": { "type": "integer" },
+        "roomCode": { "type": "string" },
+        "roomAccessType": { "type": "string", "enum": ["PUBLIC", "PRIVATE_CODE", "QR", "INVITE_ONLY"] },
+        "roomExpiresAtMillis": { "type": "integer" },
+        "roomAuthorizedUids": { "type": "array" },
+        "evidenceUrl": { "type": "string" },
+        "progressionFrozen": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["tournamentId", "hostUid", "visibility", "authorizedUids", "roundNumber", "groupName", "participantAId", "participantAName", "participantBId", "participantBName", "scoreA", "scoreB", "winnerId", "winnerName", "status", "linkedBroadcastId", "scheduledTimeMillis", "announcement", "createdAt", "updatedAt"]
+    },
+    "TournamentStanding": {
+      "title": "TournamentStanding",
+      "description": "League or Group standing row",
+      "type": "object",
+      "properties": {
+        "tournamentId": { "type": "string" },
+        "hostUid": { "type": "string" },
+        "visibility": { "type": "string", "enum": ["PUBLIC", "PRIVATE"] },
+        "authorizedUids": { "type": "array" },
+        "participantId": { "type": "string" },
+        "participantName": { "type": "string" },
+        "groupName": { "type": "string" },
+        "played": { "type": "integer" },
+        "wins": { "type": "integer" },
+        "draws": { "type": "integer" },
+        "losses": { "type": "integer" },
+        "points": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["tournamentId", "hostUid", "visibility", "authorizedUids", "participantId", "participantName", "groupName", "played", "wins", "draws", "losses", "points", "createdAt", "updatedAt"]
+    },
+    "Broadcast": {
+      "title": "Broadcast",
+      "description": "Live, scheduled, ended, or recorded gameplay stream",
+      "type": "object",
+      "properties": {
+        "hostUid": { "type": "string" },
+        "hostUsername": { "type": "string" },
+        "hostAvatarKey": { "type": "string" },
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "gameId": { "type": "string" },
+        "gameName": { "type": "string" },
+        "tournamentId": { "type": "string" },
+        "matchId": { "type": "string" },
+        "visibility": { "type": "string", "enum": ["PUBLIC", "PRIVATE"] },
+        "broadcastMode": { "type": "string", "enum": ["SCREEN", "CAMERA", "SCREEN_FACECAM", "CAMERA_ONLY"] },
+        "micEnabled": { "type": "boolean" },
+        "facecamEnabled": { "type": "boolean" },
+        "coverKey": { "type": "string" },
+        "status": { "type": "string", "enum": ["LIVE", "SCHEDULED", "ENDED", "RECORDED"] },
+        "agoraChannel": { "type": "string" },
+        "viewerCount": { "type": "integer" },
+        "likesCount": { "type": "integer" },
+        "authorizedUids": { "type": "array" },
+        "recordingDurationSec": { "type": "integer" },
+        "videoUrl": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["hostUid", "hostUsername", "hostAvatarKey", "title", "description", "gameId", "gameName", "tournamentId", "matchId", "visibility", "broadcastMode", "micEnabled", "facecamEnabled", "coverKey", "status", "agoraChannel", "viewerCount", "likesCount", "authorizedUids", "recordingDurationSec", "createdAt", "updatedAt"]
+    },
+    "LiveChatMessage": {
+      "title": "LiveChatMessage",
+      "description": "Real-time message inside a live broadcast",
+      "type": "object",
+      "properties": {
+        "broadcastId": { "type": "string" },
+        "hostUid": { "type": "string" },
+        "visibility": { "type": "string", "enum": ["PUBLIC", "PRIVATE"] },
+        "authorizedUids": { "type": "array" },
+        "senderUid": { "type": "string" },
+        "senderUsername": { "type": "string" },
+        "senderAvatarKey": { "type": "string" },
+        "text": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["broadcastId", "hostUid", "visibility", "authorizedUids", "senderUid", "senderUsername", "senderAvatarKey", "text", "createdAt", "updatedAt"]
+    },
+    "PrivateCode": {
+      "title": "PrivateCode",
+      "description": "Non-listable private stream or tournament invite code",
+      "type": "object",
+      "properties": {
+        "targetType": { "type": "string", "enum": ["BROADCAST", "TOURNAMENT", "MATCH_ROOM"] },
+        "targetId": { "type": "string" },
+        "hostUid": { "type": "string" },
+        "title": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["targetType", "targetId", "hostUid", "title", "createdAt", "updatedAt"]
+    },
+    "Team": {
+      "title": "Team",
+      "description": "Competitive gaming team roster",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "tag": { "type": "string" },
+        "description": { "type": "string" },
+        "logoKey": { "type": "string" },
+        "visibility": { "type": "string", "enum": ["PUBLIC"] },
+        "leaderUid": { "type": "string" },
+        "leaderName": { "type": "string" },
+        "memberUids": { "type": "array" },
+        "memberNames": { "type": "array" },
+        "invitedUids": { "type": "array" },
+        "wins": { "type": "integer" },
+        "tournamentsPlayed": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["name", "tag", "description", "logoKey", "visibility", "leaderUid", "leaderName", "memberUids", "memberNames", "invitedUids", "wins", "tournamentsPlayed", "createdAt", "updatedAt"]
+    },
+    "Follow": {
+      "title": "Follow",
+      "description": "Directional follower relationship",
+      "type": "object",
+      "properties": {
+        "followerUid": { "type": "string" },
+        "targetUid": { "type": "string" },
+        "followerUsername": { "type": "string" },
+        "targetUsername": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["followerUid", "targetUid", "followerUsername", "targetUsername", "createdAt", "updatedAt"]
+    },
+    "Conversation": {
+      "title": "Conversation",
+      "description": "Private 1-to-1 gaming community conversation",
+      "type": "object",
+      "properties": {
+        "participantUids": { "type": "array" },
+        "participantNames": { "type": "object" },
+        "lastMessage": { "type": "string" },
+        "lastSenderUid": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["participantUids", "participantNames", "lastMessage", "lastSenderUid", "createdAt", "updatedAt"]
+    },
+    "DirectMessage": {
+      "title": "DirectMessage",
+      "description": "Message inside a 1-to-1 conversation",
+      "type": "object",
+      "properties": {
+        "senderUid": { "type": "string" },
+        "senderName": { "type": "string" },
+        "text": { "type": "string" },
+        "participantUids": { "type": "array" },
+        "readBy": { "type": "array" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["senderUid", "senderName", "text", "participantUids", "readBy", "createdAt", "updatedAt"]
+    },
+    "ModerationReport": {
+      "title": "ModerationReport",
+      "description": "User-submitted moderation report",
+      "type": "object",
+      "properties": {
+        "reporterUid": { "type": "string" },
+        "targetType": { "type": "string", "enum": ["USER", "BROADCAST", "TOURNAMENT", "MESSAGE"] },
+        "targetId": { "type": "string" },
+        "reason": { "type": "string" },
+        "details": { "type": "string" },
+        "status": { "type": "string", "enum": ["SUBMITTED", "UNDER_REVIEW", "RESOLVED", "DISMISSED"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["reporterUid", "targetType", "targetId", "reason", "details", "status", "createdAt", "updatedAt"]
+    },
+    "OrganizerProfile": {
+      "title": "OrganizerProfile",
+      "description": "Tournament Manager organizer profile, status, and default preferences",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "username": { "type": "string" },
+        "displayName": { "type": "string" },
+        "photoUrl": { "type": "string" },
+        "avatarAssetId": { "type": "string" },
+        "organizerBio": { "type": "string" },
+        "country": { "type": "string" },
+        "contactEmail": { "type": "string" },
+        "contactPhone": { "type": "string" },
+        "status": { "type": "string", "enum": ["PENDING", "ACTIVE", "RESTRICTED", "SUSPENDED", "REVOKED"] },
+        "acceptedTerms": { "type": "boolean" },
+        "acceptedRules": { "type": "boolean" },
+        "assignedByUid": { "type": "string" },
+        "assignedTournamentIds": { "type": "array" },
+        "defaultFormat": { "type": "string" },
+        "defaultCompetitionType": { "type": "string" },
+        "defaultRegMethod": { "type": "string" },
+        "defaultApprovalMode": { "type": "string" },
+        "defaultVisibility": { "type": "string" },
+        "defaultMaxParticipants": { "type": "integer" },
+        "defaultMatchIntervalMinutes": { "type": "integer" },
+        "notifyOrganizerAlerts": { "type": "boolean" },
+        "tournamentsCreatedCount": { "type": "integer" },
+        "completedTournamentsCount": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "username", "displayName", "status", "acceptedTerms", "acceptedRules", "createdAt", "updatedAt"]
+    },
+    "PlatformSettings": {
+      "title": "PlatformSettings",
+      "description": "Owner-configured organizer activation policy",
+      "type": "object",
+      "properties": {
+        "activationMode": { "type": "string", "enum": ["AUTOMATIC", "APPROVAL", "INVITE_ONLY"] },
+        "requireVerifiedEmail": { "type": "boolean" },
+        "updatedByUid": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["activationMode", "requireVerifiedEmail", "updatedByUid", "createdAt", "updatedAt"]
+    },
+    "MatchDispute": {
+      "title": "MatchDispute",
+      "description": "Match complaint and evidence review record",
+      "type": "object",
+      "properties": {
+        "tournamentId": { "type": "string" },
+        "hostUid": { "type": "string" },
+        "matchId": { "type": "string" },
+        "matchTitle": { "type": "string" },
+        "visibility": { "type": "string", "enum": ["PUBLIC", "PRIVATE"] },
+        "authorizedUids": { "type": "array" },
+        "reporterUid": { "type": "string" },
+        "reporterName": { "type": "string" },
+        "respondentName": { "type": "string" },
+        "reason": { "type": "string" },
+        "details": { "type": "string" },
+        "evidenceUrl": { "type": "string" },
+        "status": { "type": "string", "enum": ["SUBMITTED", "UNDER_REVIEW", "AWAITING_EVIDENCE", "RESOLVED", "REJECTED", "ESCALATED"] },
+        "resolutionNotes": { "type": "string" },
+        "resolvedByUid": { "type": "string" },
+        "resolvedByName": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["tournamentId", "hostUid", "matchId", "matchTitle", "visibility", "authorizedUids", "reporterUid", "reporterName", "reason", "details", "status", "createdAt", "updatedAt"]
+    },
+    "TournamentAnnouncement": {
+      "title": "TournamentAnnouncement",
+      "description": "Targeted announcement sent by a Tournament Manager",
+      "type": "object",
+      "properties": {
+        "tournamentId": { "type": "string" },
+        "hostUid": { "type": "string" },
+        "visibility": { "type": "string", "enum": ["PUBLIC", "PRIVATE"] },
+        "authorizedUids": { "type": "array" },
+        "senderUid": { "type": "string" },
+        "senderName": { "type": "string" },
+        "title": { "type": "string" },
+        "message": { "type": "string" },
+        "recipientScope": { "type": "string" },
+        "recipientCount": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["tournamentId", "hostUid", "visibility", "authorizedUids", "senderUid", "senderName", "title", "message", "recipientScope", "recipientCount", "createdAt", "updatedAt"]
+    },
+    "TournamentChatMessage": {
+      "title": "TournamentChatMessage",
+      "description": "Moderated tournament or match-specific chat message",
+      "type": "object",
+      "properties": {
+        "tournamentId": { "type": "string" },
+        "hostUid": { "type": "string" },
+        "matchId": { "type": "string" },
+        "visibility": { "type": "string", "enum": ["PUBLIC", "PRIVATE"] },
+        "authorizedUids": { "type": "array" },
+        "senderUid": { "type": "string" },
+        "senderUsername": { "type": "string" },
+        "senderAvatarKey": { "type": "string" },
+        "text": { "type": "string" },
+        "pinned": { "type": "boolean" },
+        "hidden": { "type": "boolean" },
+        "reportedByUids": { "type": "array" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["tournamentId", "hostUid", "matchId", "visibility", "authorizedUids", "senderUid", "senderUsername", "senderAvatarKey", "text", "pinned", "hidden", "reportedByUids", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Public gaming profiles indexed by user ID"
+    },
+    "/users/{userId}/private/{docId}": {
+      "schema": { "$ref": "#/entities/PrivateAccount" },
+      "description": "Private PII and user settings"
+    },
+    "/users/{userId}/notifications/{notificationId}": {
+      "schema": { "$ref": "#/entities/ArenaNotification" },
+      "description": "User notification inbox"
+    },
+    "/organizer_profiles/{userId}": {
+      "schema": { "$ref": "#/entities/OrganizerProfile" },
+      "description": "Tournament Manager organizer profiles and status"
+    },
+    "/platform_settings/{settingId}": {
+      "schema": { "$ref": "#/entities/PlatformSettings" },
+      "description": "Platform-wide organizer activation policies"
+    },
+    "/games/{gameId}": {
+      "schema": { "$ref": "#/entities/Game" },
+      "description": "Game directory entries"
+    },
+    "/tournaments/{tournamentId}": {
+      "schema": { "$ref": "#/entities/Tournament" },
+      "description": "Tournament definitions"
+    },
+    "/tournaments/{tournamentId}/registrations/{regId}": {
+      "schema": { "$ref": "#/entities/TournamentRegistration" },
+      "description": "Tournament participant/team registrations"
+    },
+    "/tournaments/{tournamentId}/matches/{matchId}": {
+      "schema": { "$ref": "#/entities/TournamentMatch" },
+      "description": "Tournament match schedule, brackets, and results"
+    },
+    "/tournaments/{tournamentId}/standings/{standingId}": {
+      "schema": { "$ref": "#/entities/TournamentStanding" },
+      "description": "League and group standings"
+    },
+    "/tournaments/{tournamentId}/disputes/{disputeId}": {
+      "schema": { "$ref": "#/entities/MatchDispute" },
+      "description": "Tournament match complaints and dispute resolutions"
+    },
+    "/tournaments/{tournamentId}/announcements/{announcementId}": {
+      "schema": { "$ref": "#/entities/TournamentAnnouncement" },
+      "description": "Tournament-scoped announcements sent by managers"
+    },
+    "/tournaments/{tournamentId}/chat/{messageId}": {
+      "schema": { "$ref": "#/entities/TournamentChatMessage" },
+      "description": "Moderated tournament and match chat messages"
+    },
+    "/broadcasts/{broadcastId}": {
+      "schema": { "$ref": "#/entities/Broadcast" },
+      "description": "Live, scheduled, ended, and recorded gameplay broadcasts"
+    },
+    "/broadcasts/{broadcastId}/chat/{messageId}": {
+      "schema": { "$ref": "#/entities/LiveChatMessage" },
+      "description": "Broadcast live chat messages"
+    },
+    "/private_codes/{code}": {
+      "schema": { "$ref": "#/entities/PrivateCode" },
+      "description": "Private stream and tournament access codes"
+    },
+    "/teams/{teamId}": {
+      "schema": { "$ref": "#/entities/Team" },
+      "description": "Gaming teams and rosters"
+    },
+    "/follows/{followId}": {
+      "schema": { "$ref": "#/entities/Follow" },
+      "description": "Follower relationships"
+    },
+    "/conversations/{conversationId}": {
+      "schema": { "$ref": "#/entities/Conversation" },
+      "description": "Private 1-to-1 conversations"
+    },
+    "/conversations/{conversationId}/messages/{messageId}": {
+      "schema": { "$ref": "#/entities/DirectMessage" },
+      "description": "Messages in a 1-to-1 conversation"
+    },
+    "/reports/{reportId}": {
+      "schema": { "$ref": "#/entities/ModerationReport" },
+      "description": "Moderation reports submitted by users"
+    },
+    "/announcements/{announcementId}": {
+      "schema": { "$ref": "#/entities/AdminAnnouncement" },
+      "description": "Admin push announcements for Vish Arena players"
+    }
+  }
+}

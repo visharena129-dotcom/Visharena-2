@@ -1,0 +1,1676 @@
+### VISH ARENA — Complete App Features, Functionality & Working Mode
+
+OFFICIAL PROJECT SPECIFICATION • VERSION 1.0
+
+![E-sports Tournament App by Sophy Inasaridze on Dribbble](https://images.openai.com/static-rsc-4/j7i1glSBVIHUSW-i6WSEa6vFpm9_2pCYwoCYR0C-hW30GtzqSYQj2IYRUvkneNWFuHOf9nM8WdBr01BTYc16myzDecAtepJy7zToY1uNsGRqIMRYteR88NFqF620x-T3ulhgkiaKGLcglHaLYJVDz-WagV6rGJCoHTcxm2XRq-WYu7VIgBBN9A43J-rqqI8U?purpose=fullsize)
+
+![Live Game Streaming App by SHIMUL BILLAH on Dribbble](https://images.openai.com/static-rsc-4/ZHiqYwaAPw_gw9jWB492fLWOu346whT7DKZc4NN4MId11E5xxrltfZ_zglFOyP2OOCgVyFNbj6LPj6-tYrA_qQVqSlJYw13E9hLKZwvRdi3E0fHcyb9lXxBspbAjjEHXQL_h4Zr6Rcr0yR8kOnT3R4WSyrrUSKqmw3FrHFgSVDrs1sj1cSVhs3qgkbHbpbbs?purpose=fullsize)
+
+![Esports Tournament Tracker Flow by Arma ® on Dribbble](https://images.openai.com/static-rsc-4/Rltpy4IOZySSfTUAid8LgoFZ9KJDArOA3BXfNhxy5FlpHPD69VL_yaBV891YvUeWi-Q3VMfxF16OMMckIoS_X8T8uUqrG4GFuelVaxbxq4_IsmnomfWmcCthSJmtXZoVxEsixdAj7md0DtRyHowMxkumeIDi45eBxiDwePX54I7g7CaNliZWfirkX3O7Jpwt?purpose=fullsize)
+
+### 1\. App overview
+
+VISH ARENA is a gaming competition, tournament management, live-streaming and gaming community platform.
+
+The application connects gamers, tournament organizers, teams, spectators and gaming communities in one place.
+
+Users can:
+
+* Discover and watch live gaming competitions.
+
+* Broadcast their own gameplay.
+
+* Create and organize tournaments.
+
+* Register individually or as teams.
+
+* Join private competitions using codes or QR codes.
+
+* Communicate with players and spectators.
+
+* Follow gamers and gaming organizers.
+
+* Manage their profiles, broadcasts and tournaments.
+
+* Watch recorded gaming broadcasts.
+
+* Discover upcoming competitions and gaming events.
+
+Main concept: Anyone can become a tournament organizer, competitor, streamer or spectator using one account.
+
+The application uses four primary navigation sections:
+
+Home
+
+Dashboard
+
+Live
+
+Broadcasts
+
+Tourney
+
+Competitions
+
+Profile
+
+Account
+
+### 2\. Account registration and authentication
+
+### 2.1 Splash screen
+
+* VISH ARENA logo and branding.
+
+* Animated or static launch screen.
+
+* Application initialization.
+
+* Firebase connection check.
+
+* Authentication session check.
+
+* Automatic navigation to the correct screen.
+
+### 2.2 Sign-up
+
+Users can create accounts using:
+
+* Username.
+
+* Email address.
+
+* Password.
+
+* Confirm password.
+
+* Profile picture (optional).
+
+* Acceptance of terms and conditions.
+
+### 2.3 Login
+
+* Email and password authentication.
+
+* Password visibility toggle.
+
+* Remember login session.
+
+* Forgot password.
+
+* Account recovery.
+
+* Sign out.
+
+### 2.4 Account types and permissions
+
+VISH ARENA uses one unified user account rather than requiring separate applications for different user roles.
+
+| User type    | Main capabilities                |
+| ------------ | -------------------------------- |
+| Viewer       | Watch live games and tournaments |
+| Competitor   | Register and participate         |
+| Streamer     | Broadcast gameplay               |
+| Organizer    | Create and manage tournaments    |
+| Team manager | Manage team registration         |
+| Super Admin  | Manage the entire platform       |
+
+A normal user can combine multiple roles. A user can watch a competition, participate in another and organize their own tournament.
+
+The Super Admin has a separate administration application.
+
+### 3\. HOME — Main dashboard
+
+![E-sports Tournament App by Sophy Inasaridze on Dribbble](https://images.openai.com/static-rsc-4/j7i1glSBVIHUSW-i6WSEa6vFpm9_2pCYwoCYR0C-hW30GtzqSYQj2IYRUvkneNWFuHOf9nM8WdBr01BTYc16myzDecAtepJy7zToY1uNsGRqIMRYteR88NFqF620x-T3ulhgkiaKGLcglHaLYJVDz-WagV6rGJCoHTcxm2XRq-WYu7VIgBBN9A43J-rqqI8U?purpose=fullsize)
+
+The Home section is the main discovery and information centre.
+
+### Features
+
+A. Header
+
+* VISH ARENA logo.
+
+* Application name.
+
+* User profile shortcut.
+
+* Notifications.
+
+* Search button.
+
+B. Featured competition
+
+* Featured tournament banner.
+
+* Tournament name.
+
+* Game image.
+
+* Competition description.
+
+* Registration status.
+
+* Explore tournament button.
+
+C. Quick actions
+
+* Go Live.
+
+* Explore Tournaments.
+
+* Teams.
+
+* Schedule.
+
+D. Live Now
+
+* Currently active public broadcasts.
+
+* Streamer username and profile image.
+
+* Game name.
+
+* Live viewer count.
+
+* Stream thumbnail.
+
+* Join Live button.
+
+E. Upcoming tournaments
+
+* Tournament title.
+
+* Game category.
+
+* Organizer.
+
+* Start date.
+
+* Registration deadline.
+
+* Available slots or unlimited capacity.
+
+* View Details button.
+
+F. Gaming discovery
+
+* Discover popular games.
+
+* Browse competitions.
+
+* Discover active streamers.
+
+* Find gaming communities.
+
+G. Search Users can search for:
+
+* Players.
+
+* Teams.
+
+* Games.
+
+* Tournaments.
+
+* Organizers.
+
+* Live broadcasts.
+
+### 4\. LIVE — Live broadcasting and viewing centre
+
+![Epic Streams – Game Streaming Mobile App UI by Blend wrk UI/UX for Blend wrk on Dribbble](https://images.openai.com/static-rsc-4/LQ7fRraYXV35ad-_2VGte1pt099mtbk7U65SHGgn1PlqgsQND87ehy2QnlKEygoygvzz3WLMnCFO0bIp7WMtBtDvAtuYdNzSq0w_pYJpj3Y2AJUYuxnom0RgCCrprQlkFR7aCluJuvYIav6V2Dq_Kv_RlPvx1teUUOkRBI4YjSqKiezrmWQljiVEWbNiYuYX?purpose=fullsize)
+
+![Game Streaming Mobile App by Andri Prasetia on Dribbble](https://images.openai.com/static-rsc-4/RDTBVkxEbEP7idExiCmiJEe1OlEnSYweP-ki1wcalbX804y3NwQucGm7P-N4vAZ0s5kkH4LPNFCjig6qG38zuMaL-TdNCowlFislQdA1xloMXzhtZrtR-izDKUW97h2cdsM9J2jT-YeJxfKDfptdQWg6_AljB5rKqnymf-lp1HapXrVEqL2A3GXL9QQ2_07z?purpose=fullsize)
+
+![Streamer UI/UX Design by Bunny on Dribbble](https://images.openai.com/static-rsc-4/6KTwG2MSvxurwPDMyC6CM3mEzNzfif3BARTUu9-8ZwWyKRcwEMrI4Z6nej50xP5sAOoR9x5uqjXuTFSNecnxLKLaAnr2C6ls5ZnG-jxC8Y3sbHAgwE-bVdA2_dVO-h_wRmi5b5ylvNasudKNIZKhVbtLrgCYUrowAZfik9_bwtAn69x78STYqPprwx608jHJ?purpose=fullsize)
+
+![Game Live Streaming Mobile App by Harunur Rashid on Dribbble](https://images.openai.com/static-rsc-4/VDTtSYTm33-PYtNwNY4jL4qrLsqpOmySpD6PRZargp0-Qn-aAn-6sDcVmkclhD7CcxKTs8noZpsEs5urshXa2cfqwUGrafw2nnFwvxtD_etg5YpT2ldb5OZUFWP-YHUyhUvvoO89hCLseZrvC-qikLqEgr8YmWW-oMVYTBEjeOhVOIcXstdWRgjQWkgmViW9?purpose=fullsize)
+
+![Streaming E-sport App by Nege on Dribbble](https://images.openai.com/static-rsc-4/bB8T5qsZ_Xor2qLcuvt78Gt9IEibNxm0hGHmfPhZ-8OrNgJEQCrDAUabYJhbtaFQ6pVjnuBGVZvVHOzazg_4xbpIQX09-WXIERBYESYN2aJXCzGY0qNXhfmcG8TCtCazAWQJBLFvKczDXgXJiERd4ovqwsl9P4jHpdreLYyy9qp3SfvEvmMDUgx0UpJCNqSY?purpose=fullsize)
+
+![Bogi Live - Streaming App by Rizal for Kretya Studio on Dribbble](https://images.openai.com/static-rsc-4/hiOINTByqWbdIJA_SjJClSVQ-vpPqb0b0NtlMgCMEZfT8u6xGoSLq1M6MYIulym3B_9E264va20YZycjnRrOkk4i__Tpz9AKZe0ZwX5yPzGEe4HkKxiCK-s_IVupGYHFit5-9bnMQzt-k-6wacyb_8f8Z_UOEDg-L7DIMN-NzDFyqJQIxBIFLexiB0wor6a-?purpose=fullsize)
+
+![E-sports App by Galaxy UX Studio on Dribbble](https://images.openai.com/static-rsc-4/c3i4M7wyX3c9bPHV6kKQ0hJQGPcdQPJfxOJkO1MiLKl3icWqiQVfuxpi824k7V6kwk0pbOOyOkT_8bOTQy-9_mYj6JEVN6qy9fScnjYlnOG_1wDj0UPjH3Lkpw1drCQqGyPg0Ut4auajxZ8YPU38sKXqdW57vO9g48862T7b19ulReTyeFXdYav1ar5O4IEj?purpose=fullsize)
+
+![5 Aplikasi Android Terbaik untuk Live Streaming Game | IDN Times](https://images.openai.com/static-rsc-4/qpzfsa3GxRr1D1UgYl-JGQKPPOBENQb7CCl2D0e0G-c0cGiQKw2wXx3DhsIR2gqUhT4B8nN344aBAjvxdGBPtMW0hgmzvFCrFHS6KdQ6kaFSQD2-6513znOEBtOyxtNEITrhktapHDeNNXiVQ7E5GiSLp04wUePWDpTRHgZHNIBj8Daos9YbKMY6oDIWoFAK?purpose=fullsize)
+
+![What is Mobizen Live? – Mobizen Recorder Support](https://images.openai.com/static-rsc-4/TQTeyW1-9E1nP0Yf-sP5c4sjm75-NzT7FMFVjrkpGNbjrdGNm1ICSZeGu9n0Nr5xEtMLBWrYIxQ48q-aK4V6vAfyrPmLGg4CU6yuT7Y20GF8niKH7eo7iMJuVZbOCtaDw-tJ045k0VcwJTcdzCYKDfFtdE1o3ZMc0Mqkzja9TbLfPnmtXFfrOToqOoO46MW8?purpose=fullsize)
+
+![Mobcrush Offers Live Streaming For Mobile Games, Enters Public Beta | Tom's Hardware](https://images.openai.com/static-rsc-4/ZdxNcQicXEoaPIlgn2OIXnkuyhmoFfhotQ5JyeqNmi-QwJR4Q1F7Jew3N5iwZg8J2YLqgIsJ8dUSbWF3JD4XKsjTaNe2TcNjq18NNMYgE8BQBQW6u8sIjb4lqE48XITs6uTsS4LrBTyDfBcO0NNwMMlIuaQ9LpJ4eCIFcuehf7XbuolH2bVVo6PcIJ40xU0T?purpose=fullsize)
+
+![](https://images.openai.com/static-rsc-4/f2ZtaAkMSBWQzOLEbKkFOdkpo3_rygRQTrQSII_uaEijKevFmWzMhXmP7WIB6MtP3FMXVPeplpJO5Ik_gd4yfSbNNgJ9DyJFwGoisBEcbVWhwpXbWTlLQcKgJr0ammiB0fbGWPYjKrpyQ7wrGxEKp7C3uVUWWnvgCccpHkC6P_4DRY7k6gAZQo4kNiTPBdJF?purpose=fullsize)
+
+![Cyberpunk UI designs, themes, templates and downloadable graphic elements on Dribbble](https://images.openai.com/static-rsc-4/b86y18oeIg2PFugCKN7OKxLbnMzXh_AW9RDsfmJ2Kr6tU61MYdlNjlYgIhXzMF5jInxW6uY0E_5AlJsp1qAbEXun6B-3VPuh7TMX3SRnrQrcy0P_0pkUFJ_pO3vCBUkYy5JeVNL-yqBpJspyW_RZT81z3j5lGQNBtK-tAcZ2WGgKH-Qj__jEhoBZxNPiJHyf?purpose=fullsize)
+
+![普象网_普象工业设计小站_工业产品创意设计_原创分享交流
+  - 普象网](https://images.openai.com/static-rsc-4/Xcene-2h81V8dP_WiEX4pj1rTbaWPSl-B1UK1knQpil2bbgAs5orCW6EkMNhw6t-mwHFfawUxwxB5G_-ZTj7WNxLnbozhRL8bGtAYavGk4gyDZBPBBisknTx4e4Qyg2nE8iQAbq1yPC-eufL3H4wfJv5YtkClYmOl-67zK1h6mEI42M_qM5tVLkSepUl2vf6?purpose=fullsize)
+
+![モイ、スマートフォンの画面をそのまま配信できるアプリ「ScreenCas」の提供開始 | gamebiz](https://images.openai.com/static-rsc-4/g2xI_WhBDwpxZXAqOeQoLakNVMak1Ogxh6toxONQ3PW4Lv4Der6p_kC6Jj9z-oXx789cdnNeZ7ONUil5NeXylwjualJ4Xs2No3AlvPWBRnHWsmNMxvUVR_lZYmCD9RctVTyIdMjFAHi_-FQmiAcXET9bwm59GMtuLn-3796iWgZ5iWkQngQ8hGq2eRkj4QJZ?purpose=fullsize)
+
+![Twitch Mini Player · Picture in Picture, Side Panel & Multistream for Chrome](https://images.openai.com/static-rsc-4/JxgTW-ZY0MSrUh23QJz8KuYA91LiUag7r1G9HeirtAHaUoA34tJm9IoQrCHWC0dMsfvZoyN2SeuHMCBdw6F--EP5SAQZEMgap43UsoVmr99e7MIOGrSDSuq8nfUW934TzWNuUybey0JqQkoXMOM9nsJQwL4nD296YxIcRqHGnomiQFb1TUE5MHh-9nSUp7yr?purpose=fullsize)
+
+![StreamyCam: Mobile Live Streaming & Screen Capture Overview | PDF](https://images.openai.com/static-rsc-4/zHU41DbRdiEssZxuDsuguZPrOFlO-luTyB0tcDeZq_StNcGgi2U7V24dml6TTmTgvxB82NC9YWXHfXOWs8wxoNc6IVYayrxyWnnbKawxWi5SfJb0DKL5TZT8IiiUoIP903KC6NqBEhsyKnMmWV6U5iGq1hPBjZFB5TP5urRAjoNuzlEwREsM1DupPvhcMsOw?purpose=fullsize)
+
+The Live section is responsible for gameplay broadcasting, live viewing and broadcast management.
+
+### 4.1 Live discovery
+
+Users can discover active public broadcasts.
+
+Live filters:
+
+* All.
+
+* Game categories.
+
+* Following.
+
+* Most viewers.
+
+* Recently started.
+
+Each live broadcast displays:
+
+* Stream thumbnail.
+
+* Streamer username.
+
+* Profile picture.
+
+* Game title.
+
+* Viewer count.
+
+* Live indicator.
+
+* Broadcast description.
+
+* Join button.
+
+Private broadcasts must never appear in public discovery or public search.
+
+### 4.2 Live sub-sections
+
+| Section       | Function                               |
+| ------------- | -------------------------------------- |
+| Discover      | Browse public live streams             |
+| Following     | Watch followed streamers               |
+| Browse Games  | Find streams by game                   |
+| Private Game  | Enter a private stream code or scan QR |
+| Go Live       | Start a broadcast                      |
+| My Broadcasts | Manage personal broadcasts             |
+
+### 4.3 Go Live — Broadcasting
+
+An authenticated user can start a live broadcast.
+
+Broadcast setup includes:
+
+* Select registered game.
+
+* Enter broadcast title.
+
+* Add description.
+
+* Select public or private visibility.
+
+* Upload thumbnail.
+
+* Enable or disable face camera.
+
+* Configure microphone.
+
+* Configure camera.
+
+* Choose gameplay screen broadcasting.
+
+* Generate stream access information.
+
+Broadcast modes
+
+* Screen broadcasting — share gameplay from the device screen.
+
+* Camera broadcasting — broadcast through the device camera.
+
+* Screen + facecam — share gameplay while displaying the player's face.
+
+* Camera-only broadcast — broadcast using the camera without gameplay screen sharing.
+
+The streaming system uses Agora for real-time audio/video communication and broadcasting.
+
+### 4.4 Private broadcasting
+
+Private streams use restricted access.
+
+When a host starts a private broadcast:
+
+* The application generates a unique Stream Code.
+
+* The application generates a QR code.
+
+* The host shares the code or QR with authorized competitors or viewers.
+
+* Users enter the code or scan the QR.
+
+* The backend validates the access.
+
+* Authorized users enter the stream.
+
+* Unauthorized users are rejected.
+
+### 4.5 Live player
+
+The live player includes:
+
+* Full-screen viewing.
+
+* Landscape mode.
+
+* Streamer information.
+
+* Game information.
+
+* Live viewer count.
+
+* Follow button.
+
+* Like button.
+
+* Live chat.
+
+* Microphone controls where permitted.
+
+* Facecam display when enabled.
+
+* Stream quality and connection handling.
+
+* Report broadcast.
+
+* Leave broadcast.
+
+### 4.6 Live chat
+
+Viewers and permitted participants can communicate during broadcasts.
+
+Features:
+
+* Real-time messages.
+
+* User profile pictures.
+
+* Usernames.
+
+* Message timestamps.
+
+* Moderation.
+
+* Block and report.
+
+* Chat restrictions for unauthorized users.
+
+### 4.7 My Broadcasts
+
+Users can manage:
+
+* Currently active broadcasts.
+
+* Scheduled broadcasts.
+
+* Ended broadcasts.
+
+* Recorded broadcasts.
+
+* Broadcast descriptions.
+
+* Broadcast visibility.
+
+* Available viewing information.
+
+### 4.8 Multiple live competitions
+
+The platform should allow users to watch other live competitions even when they are also competition organizers.
+
+A user should not be forced to stop managing a tournament simply because they open another broadcast.
+
+### 5\. TOURNEY — Tournament management centre
+
+![E-sports Tournament App by Sophy Inasaridze on Dribbble](https://images.openai.com/static-rsc-4/j7i1glSBVIHUSW-i6WSEa6vFpm9_2pCYwoCYR0C-hW30GtzqSYQj2IYRUvkneNWFuHOf9nM8WdBr01BTYc16myzDecAtepJy7zToY1uNsGRqIMRYteR88NFqF620x-T3ulhgkiaKGLcglHaLYJVDz-WagV6rGJCoHTcxm2XRq-WYu7VIgBBN9A43J-rqqI8U?purpose=fullsize)
+
+![Esports App UI Designs - Invader Esports Dark Theme by Tushar gupta on Dribbble](https://images.openai.com/static-rsc-4/2ZocpTeTx1UiXAbAFmIwGI1lwAFXYXSCC9iDvTcKzpQ6woweE2tKbsHgHf-4KL8uN37QnM2mNbxqxSiK4vpdZwO2k1e3aikuaDti3pchK6_kllPf4UOzRd6_TKBWXPQ3_hmgVlzcI3OriRSoHQljEJrHuZYdCPoseR7sGLNjNg42g3pseXF8LWf5aGI0EhTl?purpose=fullsize)
+
+![Gaming Contest App UI by Kinza Afzal on Dribbble](https://images.openai.com/static-rsc-4/0iKrkyokslqzck-MP5gWkvllrfXcwPFpblCmCUWit7jUqThXqMxpJnv7xAyk9wW75lvVCq52Ss_uWctpeDY4djrB963F9LTvbwGQeaf5QUZwHXS0Rh8BcPkEe6PuvVJYWUFSE1r9L44_e3xKLBkd6Ki2dU4hfz1dqwqewgkpFont4qMyCDi4WUcrEiM6nNe7?purpose=fullsize)
+
+![Goodface agency Reviews (48), Pricing, Services & Verified Ratings](https://images.openai.com/static-rsc-4/OHliQFMv30iiCRte5d9dR4LyeV8zmtjkEbEfQ23WVf7ODP65ugAGsv-YMr9FKYADjhVvsL-sPlboOntOSALiOjzVUvH3V2vE6sJS1frjbyXRnVdsIxgW9a-mpSf-iYg7U08hxRT-FIr4NmEW6oKHhE9IMTswZ-AzS8TFpTdOdvVGCMWnkZ5oc8rNbDdRSv58?purpose=fullsize)
+
+![Tournament App designs, themes, templates and downloadable graphic elements on Dribbble](https://images.openai.com/static-rsc-4/9lIAo0yDiEEXQfKsrHSh0v-Gtd7gEe4HWApV3_rCYM_09SQMlnnV7igp2LPScpVXUBRofiUDTrVqwFrxCCvYR0xlJAoVmRgTFpCmv-MyVEXtcseCZXR6KqTzcI9o-rIZMTv_FxeOY1Na0c3UxVJHjmp5X0UnUuq313naIccxIrPlB6q5ds18B1NhB32fPppK?purpose=fullsize)
+
+![Event Registration - Gaming UI - Mobile by Abdullah Qamar on Dribbble](https://images.openai.com/static-rsc-4/SqJhn2pSfBrJ2nZL-F98hnmh5kfcJVMkd8U00xVavm69cln1fcAox50dI1U0dPCntO8SsAJvZ1a_JlTTIBxAoavjkZV75GOVNOyPb0scM9ORG7YW1ZOlpYsfJ10SRCq7hRmHsb1F2FJTbFdWHxgegIrJMgLtagZhxv3EVWvGSMSKnyvDKcDrUh3TtitHM4lT?purpose=fullsize)
+
+![E-sports Tournament App UI: Reference Design :: Behance](https://images.openai.com/static-rsc-4/ucPuPAtr-2y85SxiIFZ-hJPj7mCvjDx1IEIDJaI-3lQMyuGok5Kk63pP1HTM96PhPnHrU0XIMS_iwg3OLqDueC4sKCyhWHxMuhCOi3nQ_fZAyJd-sCy56ejqnSc3KaqJ9DCEzip5FloUmI58NdV3sbv_6lIkaE_iwhya6c2J_nlUSjp_Mzl3rpuyK9IoOnKq?purpose=fullsize)
+
+![Ultimate e-Sports Tournament Management App - Flutter Complete Solution by sadacode](https://images.openai.com/static-rsc-4/KKGPwgsbNYiiFbbfnsQocY5kScimcYLsHEMMs2eDVO6Od0km0kpO2Tw6AqXk2hgum-mlX-pUNt4QFVogoE8V8DbVXy_6skUegaIzB0KC_5QEwOA6X0S0oD7gXboroMp6PyzIR2LtZKhuCCiBUHzSHNyuT6wsQpgHM7a2UYMCbIREtT5dY59cBGaZ3WuIrEYI?purpose=fullsize)
+
+![TETO Games - Sports App | MWM](https://images.openai.com/static-rsc-4/108OS2gEAKgHKtc6rp9kQanbyRB6fbSPxdEEaNpQ9c-OXMuLHmjckJY21yRIoslodWIXePAhu5hXD_b9GsVus0Z7W9MUEP3qzgCJMSPIrYCDBZSMXL23tFg-ikYtC2ON-UwnuEoTP4VaFw3jmkmNl01Le1-mH7ZaGuAiX1buqH5ixAvPhCnm8u2WL1imlEuQ?purpose=fullsize)
+
+![eSport Tournament App by Bayu Wiranagara on Dribbble](https://images.openai.com/static-rsc-4/nFapL1ZoMKHONF2-qY6j700rIaMerp1x26OaZb7IjOXIsH67snOo9CfGqNpWsZ30LJnQcMlWf3zJB_FkLCPDZysEHd0IBNmjUqCT_SQ9Hdir7IoCKykcjvg6GzVHHY_Aftz_UcgfgM1Cf4LQRTN9l5bWNV25T7TbQEtkfm7rjbe44IiXIjBHckpR6QbA0FBZ?purpose=fullsize)
+
+![BattleXO | Product Design & UI/UX :: Behance](https://images.openai.com/static-rsc-4/Rd2uutybSLnLwIaaiG_BNum2D9-2CqPBu6DZLfPqJhd-J0PpMlq9cJ5z78UIHeWcjaiLgLVjgUkwBY1xpSjfgsTSbUeNkkpSxaisiTf-fCkcpPYSW0fRk5kMntzu8BYR9WHQPy8N69FWS3630HS8l19S2EbJ2UadzSLTRB2uwNkUGfEozkn8MMMm6BImOhz6?purpose=fullsize)
+
+![Bracket | UEFA Women's EURO 2025 | UEFA.com](https://images.openai.com/static-rsc-4/df_yzfJQWgxT-UV8MAXTCn4mO4e2-mGtwhGtoa1d90Mng_JpyDsTYHoMmCZI1ZXTYtE53b_UaiJAcmfKWhlv1u_1qcy-jfb74lSGqxCPEbnkJRuvWn-HSTemJzjunabGdVcXcPcOzLQv4WehNvMZ9_5Gtu48qa8_a_I5ebtKjrXa15UotR9NYa4_vRwEkgqm?purpose=fullsize)
+
+![Ultimate e-Sports Tournament Management App - Flutter Complete Solution by sadacode](https://images.openai.com/static-rsc-4/w6MiCKzksAaGm9vjIzeYaT8AGsZp6zLq_o_S8i6zUSy8p8O8GdBwAcG5I62h6MdwhZGjgBR_0YxypBG6XGSsAM20BK_Apo2NZdT1h0xA8Z088VOGduaypBb45HNETXeR66gIi3v_olskZmprAewZyO5dJKToujKa8wdqUggrmm-JWmvWy7zxAUlM3TPV9r5I?purpose=fullsize)
+
+Tourney is the competition creation, registration, organization and management centre.
+
+It contains two major areas:
+
+* Tournament Organizer.
+
+* My Tournaments.
+
+### 5.1 Tournament discovery
+
+Users can browse:
+
+* Public tournaments.
+
+* Upcoming tournaments.
+
+* Ongoing tournaments.
+
+* Completed tournaments.
+
+* Tournaments by game.
+
+* Tournaments by competition format.
+
+Tournament cards display:
+
+* Tournament title.
+
+* Game.
+
+* Organizer.
+
+* Thumbnail.
+
+* Competition format.
+
+* Registration status.
+
+* Starting date.
+
+* Participant count.
+
+* View Details button.
+
+### 5.2 Create tournament
+
+Any authenticated user can create a tournament.
+
+Tournament creation form:
+
+| Field                 | Function                   |
+| --------------------- | -------------------------- |
+| Tournament name       | Competition title          |
+| Game                  | Select or register a game  |
+| Description           | Explain competition        |
+| Thumbnail             | Tournament cover           |
+| Start date            | Competition date           |
+| Registration deadline | Last registration date     |
+| Competition format    | League, groups or knockout |
+| Registration method   | Individual or team         |
+| Participation limit   | Unlimited or defined limit |
+| Approval method       | Automatic or manual        |
+| Visibility            | Public or private          |
+| Rules                 | Competition instructions   |
+| Prize details         | Optional prize information |
+
+### 5.3 Supported tournament formats
+
+League format
+
+* Competitors play against each other.
+
+* Points are awarded.
+
+* Standings are calculated.
+
+* Winners are determined by rankings.
+
+Group format
+
+* Participants are divided into groups.
+
+* Each group has its own standings.
+
+* Qualified participants advance.
+
+Knockout format
+
+* Participants compete in elimination rounds.
+
+* Winners progress.
+
+* Losing participants are eliminated.
+
+* Final match determines the champion.
+
+### 5.4 Registration system
+
+Both individual and team registration are supported.
+
+Individual registration
+
+* User opens tournament.
+
+* Selects Register.
+
+* Submits required information.
+
+* Registration is saved.
+
+* Organizer approves or registration is automatically accepted.
+
+Team registration
+
+* Team manager creates or selects a team.
+
+* Adds team members.
+
+* Submits team registration.
+
+* Organizer reviews the application if approval is required.
+
+* Team receives registration status.
+
+### 5.5 Registration approval
+
+Two modes:
+
+* Automatic approval: eligible registrations are accepted immediately.
+
+* Manual approval: organizer reviews and accepts or rejects applications.
+
+Registration statuses:
+
+* Pending.
+
+* Approved.
+
+* Rejected.
+
+* Cancelled.
+
+* Withdrawn.
+
+### 5.6 Tournament organizer dashboard
+
+The tournament creator receives management controls.
+
+Features:
+
+* Edit tournament details.
+
+* Manage registration.
+
+* Approve or reject participants.
+
+* Manage teams.
+
+* View participant lists.
+
+* Organize groups.
+
+* Generate match schedules.
+
+* Create brackets.
+
+* Update match results.
+
+* Manage standings.
+
+* Announce match information.
+
+* Manage private access.
+
+* Start or end competitions.
+
+* View tournament statistics.
+
+### 5.7 Tournament matches
+
+Each match can contain:
+
+* Match ID.
+
+* Tournament ID.
+
+* Competitor or team names.
+
+* Scheduled time.
+
+* Match status.
+
+* Score.
+
+* Result.
+
+* Winner.
+
+* Live broadcast reference.
+
+Match statuses:
+
+* Scheduled.
+
+* Ready.
+
+* Live.
+
+* Completed.
+
+* Cancelled.
+
+### 5.8 Private games and tournaments
+
+The private game section allows authorized users to:
+
+* Enter a competition access code.
+
+* Scan a QR code.
+
+* Request access when required.
+
+* View approved private competitions.
+
+* Join the corresponding competition or broadcast.
+
+### 5.9 Tournament live integration
+
+Organizers can connect a live broadcast to a tournament match.
+
+For example:
+
+* Organizer creates a tournament.
+
+* Players register.
+
+* Organizer creates the match schedule.
+
+* A competitor starts the match broadcast.
+
+* The stream is linked to the match.
+
+* Authorized participants join using the appropriate access method.
+
+* Spectators watch public broadcasts.
+
+* Results are submitted.
+
+* Standings and brackets are updated.
+
+* The tournament continues until completion.
+
+### 6\. PROFILE — User account and gaming identity
+
+![Coalition | Ux Design Portfoli 1](https://images.openai.com/static-rsc-4/GXkIrhwDWZT6r6zmUSQYU8HUkV0EOsMn5ijd92_zJNPwJQ5fjz5oFheOgN4UQ4_tDuKm3jMSPT3Lcu81_yv-QmGHi54vzozeD0O5Nf1-QbtSHX1As-nO3Wz4ymeDmo3jZBcf5nBh8qj14UoUgsDPr1fArJ2P-AIEaQDu3iWmT5-k5-Iwtohw2UcFlQKaaJFm?purpose=fullsize)
+
+The Profile section is the personal account management centre.
+
+### 6.1 Profile information
+
+* Profile picture.
+
+* Username.
+
+* Display name.
+
+* User biography.
+
+* Account creation date.
+
+* Gaming interests.
+
+* Follow count.
+
+* Followers count.
+
+* Total broadcasts.
+
+* Tournament participation.
+
+* Tournament achievements.
+
+### 6.2 Profile management
+
+Users can:
+
+* Edit username where permitted.
+
+* Change profile picture.
+
+* Edit biography.
+
+* Update account information.
+
+* Change password.
+
+* Manage privacy settings.
+
+* Manage notifications.
+
+* Block users.
+
+* Report accounts.
+
+* Sign out.
+
+### 6.3 Following and followers
+
+* Follow other users.
+
+* Unfollow users.
+
+* View followers.
+
+* View following list.
+
+* Discover recommended gamers.
+
+* Receive notifications about followed streamers.
+
+### 6.4 Profile visibility
+
+Default profile visibility is public.
+
+Users can switch their profiles to private.
+
+Private profile functionality:
+
+* Restrict profile information to approved viewers.
+
+* Manage follow requests.
+
+* Control who can access private profile content.
+
+* Allow private messaging between users who follow each other.
+
+### 6.5 User gaming activity
+
+The profile displays:
+
+* Active broadcasts.
+
+* Recorded broadcasts.
+
+* Scheduled broadcasts.
+
+* Organized tournaments.
+
+* Participated tournaments.
+
+* Teams.
+
+* Competition history.
+
+* Achievements.
+
+### 7\. Gaming community and social interaction
+
+VISH ARENA is also a gaming community.
+
+### 7.1 User interaction
+
+* Follow and unfollow.
+
+* Like live broadcasts.
+
+* View broadcast information.
+
+* Share tournament information.
+
+* Communicate through live chat.
+
+* Send permitted private messages.
+
+* View other gamers' profiles.
+
+### 7.2 Tournament discovery feed
+
+Inside the Tourney section, users can discover gaming competition content through a visual feed.
+
+Each item can display:
+
+* Organizer username.
+
+* Organizer profile picture.
+
+* Follow button.
+
+* Competition thumbnail.
+
+* Game title.
+
+* Competition description.
+
+* Viewer count.
+
+* Like count.
+
+* Join or View Competition button.
+
+This is a competition-discovery feed, not a separate general-purpose social posting or premium subscription system.
+
+### 7.3 Messaging
+
+* User-to-user private messages.
+
+* Conversation list.
+
+* Message timestamps.
+
+* Read status.
+
+* Follow-based messaging permissions.
+
+* Blocking and reporting.
+
+### 7.4 Team system
+
+Users can create and manage gaming teams.
+
+Features:
+
+* Create team.
+
+* Team name.
+
+* Team logo.
+
+* Team description.
+
+* Team leader.
+
+* Add members.
+
+* Remove members.
+
+* Invite players.
+
+* Accept or reject invitations.
+
+* View team members.
+
+* Register a team for tournaments.
+
+* View team competition history.
+
+### 8\. Game management system
+
+The application supports multiple mobile games.
+
+### Features
+
+* Game directory.
+
+* Game categories.
+
+* Game logos and thumbnails.
+
+* Game descriptions.
+
+* Game-specific tournaments.
+
+* Game-specific live broadcasts.
+
+* Game-specific match records.
+
+### Game registration
+
+An authenticated user can register a game that is not already in the platform's directory.
+
+Registration information:
+
+* Game name.
+
+* Game image.
+
+* Game category.
+
+* Description.
+
+* Supported platform.
+
+* Optional game information.
+
+The game registration process should prevent duplicate entries and allow Super Admin review or management.
+
+### 9\. Image and video management system
+
+VISH ARENA includes a central media management system.
+
+### 9.1 User uploads
+
+Users can upload:
+
+* Profile pictures.
+
+* Team logos.
+
+* Tournament thumbnails.
+
+* Broadcast thumbnails.
+
+* Approved gaming images.
+
+* Other supported profile media.
+
+### 9.2 Built-in VISH ARENA Image Gallery
+
+Users can select official images without uploading their own.
+
+The gallery contains:
+
+* Default avatars.
+
+* Gaming backgrounds.
+
+* Decorative profile images.
+
+* Official profile assets.
+
+* Approved gaming graphics.
+
+Ownership rules:
+
+* Super Admin manages official gallery assets.
+
+* Users can select official assets.
+
+* Users can upload their own images.
+
+* User uploads remain user-owned.
+
+* Users cannot overwrite official gallery assets.
+
+* Super Admin can add, update and remove official assets.
+
+### 9.3 Media storage
+
+The planned services are:
+
+| Service    | Responsibility                           |
+| ---------- | ---------------------------------------- |
+| Cloudinary | Image and supported video asset storage  |
+| Firebase   | Media metadata, ownership and references |
+| Agora      | Real-time live audio/video transmission  |
+
+Recorded broadcasts can be uploaded to media storage when recording and upload functionality is implemented.
+
+### 10\. Notification system
+
+Notifications keep users informed about platform activities.
+
+### Notification types
+
+Account notifications
+
+* New followers.
+
+* Follow requests.
+
+* Account security alerts.
+
+Tournament notifications
+
+* Registration confirmation.
+
+* Registration approval.
+
+* Registration rejection.
+
+* Tournament starting soon.
+
+* Match schedule updates.
+
+* Match results.
+
+* Tournament announcements.
+
+Live notifications
+
+* Followed streamer goes live.
+
+* Private stream invitation.
+
+* Broadcast announcements.
+
+Team notifications
+
+* Team invitations.
+
+* Team membership changes.
+
+* Tournament registration updates.
+
+### Notification controls
+
+* Notification centre.
+
+* Read and unread notifications.
+
+* Mark all as read.
+
+* Notification preferences.
+
+* Push notifications.
+
+### 11\. Search and discovery system
+
+A global search function helps users find information throughout the platform.
+
+Search categories:
+
+* Users.
+
+* Teams.
+
+* Games.
+
+* Tournaments.
+
+* Organizers.
+
+* Public live broadcasts.
+
+Search should support:
+
+* Username search.
+
+* Game name search.
+
+* Tournament title search.
+
+* Category filtering.
+
+* Recent searches.
+
+* Relevant results.
+
+* Empty search states.
+
+Private streams and restricted private content must not be exposed through public search.
+
+### 12\. Super Admin — Separate administration application
+
+![Game Hub – Admin Panel Dashboard | Manage, Monitor, Optimize by Abdullah Al Mamun on Dribbble](https://images.openai.com/static-rsc-4/9QTRvsB9vZk-0y3lNeNsTBu80Us7LIU9bq69SlbDmsUoFECR4WV5J3mAhes5boR3EE-wn5gsLk0iKhht4DVpiSNUNVP4Bx-Zcg3la7FNwfJ5hR-glYZb8Reg7iJZ8y0RUo1TnjnS0wvluJSbMB7tWIzI_Nakla-LoYvmqjjf6TTCLwImsQu5qBkZ7UCFTyYi?purpose=fullsize)
+
+The Super Admin system is a separate Android application used by the platform owner.
+
+It is not an ordinary user account feature.
+
+### 12.1 Admin security
+
+* Admin login.
+
+* Passcode protection.
+
+* Change passcode.
+
+* Disable passcode where configured.
+
+* Secure session management.
+
+* Admin authorization verification.
+
+### 12.2 Dashboard
+
+* Total registered users.
+
+* Active users.
+
+* Total tournaments.
+
+* Active tournaments.
+
+* Total broadcasts.
+
+* Active live broadcasts.
+
+* Registered games.
+
+* Platform activity.
+
+### 12.3 User management
+
+* Search users.
+
+* View user profiles.
+
+* Suspend accounts.
+
+* Restore accounts.
+
+* Review reports.
+
+* Manage inappropriate accounts.
+
+* Manage account restrictions.
+
+### 12.4 Tournament management
+
+* View all tournaments.
+
+* Search tournaments.
+
+* Review tournament information.
+
+* Edit or remove inappropriate tournaments.
+
+* Manage reported competitions.
+
+* Monitor platform-wide competition activity.
+
+### 12.5 Live broadcast moderation
+
+* View active public broadcasts.
+
+* Review reported broadcasts.
+
+* Remove prohibited broadcasts.
+
+* Restrict abusive users.
+
+* Manage moderation actions.
+
+### 12.6 Game management
+
+* Add games.
+
+* Edit game information.
+
+* Upload game images.
+
+* Approve or reject game registrations.
+
+* Remove duplicate games.
+
+### 12.7 Official image gallery management
+
+* Upload official images.
+
+* Add default avatars.
+
+* Add backgrounds.
+
+* Organize gallery categories.
+
+* Replace official images.
+
+* Delete inappropriate or outdated assets.
+
+### 12.8 Notifications management
+
+* Send platform-wide announcements.
+
+* Send important maintenance notices.
+
+* Notify users about platform updates.
+
+* Send competition announcements where authorized.
+
+### 12.9 Reports and moderation
+
+* Review user reports.
+
+* Investigate reported content.
+
+* Take moderation actions.
+
+* Track reported accounts.
+
+* Maintain moderation records.
+
+The administration application does not need separate Posts or Premium management sections.
+
+### 13\. Security, privacy and protection
+
+Security must be built into every major system.
+
+### Authentication security
+
+* Firebase Authentication.
+
+* Unique Firebase user IDs.
+
+* Authenticated access.
+
+* Secure password recovery.
+
+### Database security
+
+* Firebase Realtime Database security rules.
+
+* User-specific data access.
+
+* Role-based permissions.
+
+* Organizer-specific management permissions.
+
+* Super Admin-only administration permissions.
+
+### Content security
+
+* User blocking.
+
+* Reporting.
+
+* Broadcast moderation.
+
+* Tournament moderation.
+
+* Private account protection.
+
+### Private stream security
+
+* Unique access codes.
+
+* QR-based access.
+
+* Backend access validation.
+
+* Private stream exclusion from discovery.
+
+* Permission checks before joining.
+
+### Important security principle
+
+Hiding a button is not security. Every sensitive operation must be checked by Firebase security rules or a trusted backend service.
+
+### 14\. Main technology and service architecture
+
+The application uses different technologies for different responsibilities.
+
+| Technology                 | Purpose                                           |
+| -------------------------- | ------------------------------------------------- |
+| Android Studio             | Android project development                       |
+| Java                       | Application programming                           |
+| XML                        | User interface layouts                            |
+| Firebase Authentication    | Account registration and login                    |
+| Firebase Realtime Database | Users, tournaments, matches, chat and app records |
+| Firebase Cloud Messaging   | Push notifications                                |
+| Agora SDK                  | Live streaming and real-time communication        |
+| Cloudinary                 | Images and supported video assets                 |
+| QR generation/scanning     | Private competition access                        |
+
+Agora technical consideration: Android screen sharing requires the user's screen-capture permission. Android system-audio capture also has an Android version requirement. Screen sharing and simultaneous facecam must be implemented and tested against the selected Agora SDK version and device capabilities. Agora Docs +1
+
+Useful implementation documentation:
+
+* [Agora Android screen sharing documentation](https://docs.agora.io/en/realtime-media/rtc/build/capture-and-render-video/screen-sharing?utm_source=chatgpt.com)
+
+* [Agora SDK release notes](https://agoradocs.vercel.app/en/interactive-live-streaming/overview/release-notes?utm_source=chatgpt.com)
+
+### 15\. Application architecture and navigation
+
+The planned Android application uses two main Activities.
+
+MainActivity
+
+Splash • Login • Sign-up • Authentication
+
+HomeActivity
+
+Entire authenticated application
+
+Home
+
+Live
+
+Tourney
+
+Profile
+
+Internal screen switching
+
+FrameLayout • Reusable screen layouts • Shared bottom navigation • Back navigation
+
+The four tabs are internal screens, not four separate Activities.
+
+The architecture also aims to:
+
+* Reuse layouts.
+
+* Load screen content when required.
+
+* Preserve navigation state.
+
+* Support back navigation.
+
+* Avoid excessive view hierarchy size.
+
+* Keep the main interface responsive.
+
+The Super Admin application is a separate APK.
+
+### 16\. Complete working mode — How VISH ARENA operates
+
+This section explains how the systems work together from the moment someone opens the application.
+
+### 16.1 First-time user workflow
+
+* Open VISH ARENA
+
+    The splash screen appears and initializes the application.
+
+* Authentication
+
+    The user creates an account or logs in.
+
+* Load HomeActivity
+
+    Firebase verifies the authenticated session and the application loads the main dashboard.
+
+* Explore the platform
+
+    The user can browse live streams, tournaments, games, teams and other users.
+
+* Choose an activity
+
+    The user can watch, compete, broadcast, create a tournament or manage a team.
+
+### 16.2 Viewer workflow
+
+### Watching a live competition
+
+* Open Live.
+
+* Browse public broadcasts.
+
+* Select a game or broadcast.
+
+* Open the live player.
+
+* Connect to the Agora stream.
+
+* Watch gameplay and interact through chat.
+
+* Follow the streamer or leave the broadcast.
+
+For private viewing, the user instead enters a Stream Code or scans the QR code. The backend verifies access before allowing entry.
+
+### 16.3 Streamer workflow
+
+### Starting a live broadcast
+
+* Open Live.
+
+* Select Go Live.
+
+* Select the game.
+
+* Enter broadcast information.
+
+* Choose public or private visibility.
+
+* Configure screen, camera and microphone.
+
+* Grant Android screen-capture permission if broadcasting the screen.
+
+* Start the Agora broadcast.
+
+* Save the broadcast record in Firebase.
+
+* Display the stream to authorized viewers.
+
+* End the broadcast and update its status.
+
+### 16.4 Tournament organizer workflow
+
+### Creating and managing a tournament
+
+* Open Tourney.
+
+* Select Tournament Organizer.
+
+* Create a tournament.
+
+* Configure game, format, registration and rules.
+
+* Publish the tournament.
+
+* Receive participant or team registrations.
+
+* Approve registrations when manual approval is selected.
+
+* Organize groups, fixtures or brackets.
+
+* Start matches.
+
+* Connect matches to live broadcasts when needed.
+
+* Record results and update standings.
+
+* Complete the tournament and publish final results.
+
+### 16.5 Competitor workflow
+
+* Browse tournaments.
+
+* Open tournament details.
+
+* Read competition rules.
+
+* Register individually or with a team.
+
+* Wait for approval if required.
+
+* Receive match information.
+
+* Prepare for the match.
+
+* Join the competition.
+
+* Participate in the game.
+
+* Follow match results and standings.
+
+* View tournament history and achievements.
+
+### 16.6 Super Admin workflow
+
+* Open the separate Super Admin APK.
+
+* Authenticate using the admin security system.
+
+* Open the dashboard.
+
+* Monitor platform activity.
+
+* Manage users and games.
+
+* Manage the official image gallery.
+
+* Review reported content.
+
+* Moderate broadcasts and tournaments.
+
+* Send announcements.
+
+* Monitor platform statistics.
+
+### 17\. Important automatic system operations
+
+These are background operations that should happen without users manually refreshing every screen.
+
+| Event                     | Automatic operation                          |
+| ------------------------- | -------------------------------------------- |
+| User signs up             | Create Firebase account and user record      |
+| User updates profile      | Update profile information                   |
+| User starts broadcasting  | Create active broadcast record               |
+| Public broadcast starts   | Add it to public discovery                   |
+| Private broadcast starts  | Exclude it from public discovery             |
+| Viewer joins stream       | Update viewer information                    |
+| Viewer leaves stream      | Update viewer information                    |
+| User follows someone      | Update follow relationships                  |
+| Tournament is published   | Make it discoverable according to visibility |
+| User registers            | Save registration and status                 |
+| Organizer approves        | Update registration status                   |
+| Match result is submitted | Update match and standings                   |
+| User goes live            | Notify eligible followers                    |
+| Broadcast ends            | Update broadcast status                      |
+| Official gallery changes  | Update available official assets             |
+
+These operations should use controlled database updates and trusted server-side validation where necessary.
+
+### 18\. Suggested Firebase data structure
+
+A logical database structure for the application:
+
+```text
+VISH_ARENA/
+│
+├── users/
+│   └── uid/
+│       ├── username
+│       ├── displayName
+│       ├── email
+│       ├── photoUrl
+│       ├── bio
+│       ├── settings/
+│       └── statistics/
+│
+├── games/
+│   └── gameId/
+│
+├── tournaments/
+│   └── tournamentId/
+│       ├── host_uid
+│       ├── details/
+│       ├── settings/
+│       ├── registrations/
+│       ├── teams/
+│       ├── groups/
+│       ├── matches/
+│       ├── standings/
+│       └── status
+│
+├── broadcasts/
+│   └── broadcastId/
+│       ├── host_uid
+│       ├── gameId
+│       ├── tournamentId
+│       ├── matchId
+│       ├── visibility
+│       ├── agoraChannel
+│       ├── status
+│       └── viewerCount
+│
+├── stream_access/
+├── teams/
+├── follows/
+├── messages/
+├── live_chats/
+├── notifications/
+├── reports/
+├── image_gallery/
+├── media/
+└── admins/
+```
+
+This is a proposed logical structure. Actual implementation should also include indexes, database rules, access validation and appropriate data separation.
+
+### 19\. Overall feature availability and development priorities
+
+The following is the intended product scope, not a claim that every feature is already implemented.
+
+| Module         | Intended functionality                     |
+| -------------- | ------------------------------------------ |
+| Authentication | Complete account management                |
+| Home           | Discovery dashboard                        |
+| Live           | Broadcasting and viewing                   |
+| Tourney        | Tournament creation and management         |
+| Profile        | User account and gaming identity           |
+| Community      | Following, messaging and interaction       |
+| Teams          | Team creation and management               |
+| Game directory | Game registration and discovery            |
+| Image gallery  | Official and user-uploaded media           |
+| Notifications  | Real-time and push notifications           |
+| Super Admin    | Platform-wide administration               |
+| Security       | Authentication, permissions and moderation |
+
+### 20\. Recommended development order
+
+To avoid building disconnected features, develop the application in this order:
+
+* Foundation
+
+    MainActivity, HomeActivity, authentication, Firebase configuration and navigation.
+
+    First priority
+
+* User system
+
+    Profile, settings, following, teams and image uploads.
+
+* Home and discovery
+
+    Dashboard, search, game directory and tournament discovery.
+
+* Tournament system
+
+    Tournament creation, registration, approvals, matches, groups, brackets and standings.
+
+* Live system
+
+    Agora integration, screen broadcasting, facecam, live player, chat and private access.
+
+* Notifications and community
+
+    Messaging, push notifications, moderation and social interactions.
+
+* Super Admin
+
+    Separate administration APK, gallery management and platform controls.
+
+* Final integration and testing
+
+    Security rules, performance, device compatibility, error handling and release preparation.
+
+### 21\. Final vision
+
+![Mobile Esports Growth 2026: Why It's the Year of the Mobile Hijack](https://images.openai.com/static-rsc-4/fPyGtm5N5Pg-xTbfFAvPbAPRtg-mNHZF8zqzJ4XDzNW8_-RlN9vixIBjAA2I8LN3BaaG54kGO5YVJP5PnwsmeQfM6kNEUtizErkyqVjj_XGZLNXsOmou_UeCY20LVBd4fYcnet3EEH4Fa6Md02nT3Y8e4BXQGUlMq5qKC9viIe0v-3XkB-NgHUOsR5tJdHIn?purpose=fullsize)
+
+VISH ARENA is intended to become an all-in-one competitive gaming ecosystem where:
+
+* Gamers compete.
+
+* Organizers create tournaments.
+
+* Players broadcast their gameplay.
+
+* Spectators watch competitions live.
+
+* Teams recruit and manage players.
+
+* Communities follow their favourite gamers.
+
+* Super Admin manages and protects the platform.
+
+The defining feature of VISH ARENA is the integration of tournaments and live gameplay broadcasting. A competition is not just a registration list or bracket; it can become a live, interactive gaming event.
+
+The same user can be a viewer, player, streamer and organizer without switching accounts or installing separate role-specific applications.
+
+Project architecture and feature specification prepared from the established VISH ARENA requirements. Features should be considered planned until their implementation and testing are complete.
+
+This is the complete functional blueprint I recommend using as the master specification for VISH ARENA development.
+
+21
+
+21
+
+21
+
+21

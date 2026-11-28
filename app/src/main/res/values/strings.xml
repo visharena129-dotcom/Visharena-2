@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">Vish Arena</string>
+    <string name="tagline">Compete • Broadcast • Organize</string>
+    <string name="company_name">Vishcom tech company ug</string>
+    <string name="splash_loading">Initializing Arena...</string>
+    <string name="sign_in_with_google">Sign in with Google</string>
+    <string name="auth_sign_in">Sign In</string>
+    <string name="auth_sign_up">Sign Up</string>
+    <string name="sign_in_with_email">Sign In with Email</string>
+    <string name="create_account">Create Account</string>
+    <string name="terms_accept_label">I accept the Vish Arena Terms of Play and Community Guidelines</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_live">Live</string>
+    <string name="nav_tourney">Tourney</string>
+    <string name="nav_profile">Profile</string>
+    <string name="cd_app_logo">Vish Arena emblem</string>
+    <string name="cd_notifications">Open notifications</string>
+    <string name="cd_search">Open global search</string>
+    <string name="cd_profile_shortcut">Open profile</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_qr_code">Private access QR code</string>
+    <string name="broadcast_channel_name">Gameplay Broadcast</string>
+    <string name="broadcast_notification_title">Vish Arena Live</string>
+    <string name="broadcast_notification_body">Your live gameplay broadcast is active</string>
+    <string name="fcm_default_channel_id" translatable="false">vish_arena_admin</string>
+    <string name="channel_admin_name">Official Admin Broadcasts</string>
+    <string name="channel_tournaments_name">Tournament &amp; Match Alerts</string>
+    <string name="channel_live_name">Live Stream Alerts</string>
+    <string name="channel_social_name">Teams, Follows &amp; Messages</string>
+    <string name="agora_not_configured_hint">Live video requires AGORA_APP_ID in AI Studio Secrets</string>
+    <string name="agora_waiting_for_host">Connecting to host stream...</string>
+    <string name="title_leaderboard">Leaderboard</string>
+    <string name="cd_leaderboard">Open tournament leaderboard</string>
+    <string name="leaderboard_live_badge">LIVE SYNC</string>
+    <string name="leaderboard_empty_title">No standings recorded yet</string>
+    <string name="leaderboard_empty_subtitle">Standings update live from Firestore as League and Group tournament matches are played.</string>
+    <string name="title_become_manager">Become a Tournament Manager</string>
+    <string name="title_manager_dashboard">Tournament Manager</string>
+    <string name="cd_manager_hub">Open Tournament Manager dashboard</string>
+    <string name="manager_cta_subtitle">Organize competitions, brackets, private rooms, live broadcasts &amp; disputes</string>
+    <string name="action_scan_checkin">Scan Check-In QR</string>
+    <string name="action_export_csv">Export CSV</string>
+    <string name="action_digital_pass">Digital Event Pass (QR)</string>
+    <string name="label_checked_in">CHECKED IN</string>
+    <string name="label_bracket_view">Bracket</string>
+    <string name="label_list_view">List</string>
+</resources>

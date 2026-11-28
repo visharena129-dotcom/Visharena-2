@@ -1,0 +1,6 @@
+{
+  "name": "Vish Arena",
+  "description": "Competitive gaming tournament management, live gameplay broadcasting, teams, and community platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

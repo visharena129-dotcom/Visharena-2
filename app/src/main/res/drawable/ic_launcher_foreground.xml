@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer hexagonal esports shield frame -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,23 L79,36 L79,63 L54,85 L29,63 L29,36 Z"
+        android:strokeColor="#00E5FF"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.5" />
+    <!-- Bold VISH ARENA "V" Wing Crest -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,40 L45,40 L54,64 L63,40 L72,40 L57,74 L51,74 Z" />
+    <!-- Crimson energy diamond core -->
+    <path
+        android:fillColor="#FF3366"
+        android:pathData="M54,32 L60,39 L54,46 L48,39 Z" />
+    <!-- Cyan lower accent chevron -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M43,69 L54,79 L65,69 L62,66 L54,73 L46,66 Z" />
+</vector>

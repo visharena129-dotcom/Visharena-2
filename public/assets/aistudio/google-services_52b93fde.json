@@ -1,0 +1,106 @@
+{
+  "project_info": {
+    "project_number": "1015831669338",
+    "firebase_url": "https://visharena-6ce2f-default-rtdb.firebaseio.com",
+    "project_id": "visharena-6ce2f",
+    "storage_bucket": "visharena-6ce2f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1015831669338:android:4c5e997faa9f6bf7538663",
+        "android_client_info": {
+          "package_name": "Com.visharena.admin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1015831669338-7ar0dbt789ue3dk1mbs42v32st2l0v02.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGqUBCDMfOPRgWXk9mh8jESelOg6TNGrE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1015831669338-7ar0dbt789ue3dk1mbs42v32st2l0v02.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1015831669338:android:4452cf443a23b064538663",
+        "android_client_info": {
+          "package_name": "Com.visharena.user"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1015831669338-ek7hk12oag2pg8f4d3gdg3371d2le78l.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "Com.visharena.user",
+            "certificate_hash": "61ed377e85d386a8dfee6b864bd85b0bfaa5af81"
+          }
+        },
+        {
+          "client_id": "1015831669338-7ar0dbt789ue3dk1mbs42v32st2l0v02.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGqUBCDMfOPRgWXk9mh8jESelOg6TNGrE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1015831669338-7ar0dbt789ue3dk1mbs42v32st2l0v02.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1015831669338:android:f789af9c3f5c1d89538663",
+        "android_client_info": {
+          "package_name": "com.visharena.pro"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1015831669338-7ar0dbt789ue3dk1mbs42v32st2l0v02.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGqUBCDMfOPRgWXk9mh8jESelOg6TNGrE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1015831669338-7ar0dbt789ue3dk1mbs42v32st2l0v02.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
